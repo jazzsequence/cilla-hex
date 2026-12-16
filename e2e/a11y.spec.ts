@@ -7,7 +7,7 @@ import { features, when } from "./helpers/config";
 const routes = [
   "/",
   "/albums",
-  "/albums/demos",
+  "/albums/dont-look-at-me",
   "/listen",
   ...when("lyrics", "/lyrics", "/lyrics/blood-doll", "/lyrics/heavy-sleeper"),
   ...when(

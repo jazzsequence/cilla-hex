@@ -33,7 +33,7 @@ test("header links navigate without reloading the page", async ({ page, isMobile
 });
 
 test("album cards and buttons navigate without reloading the page", async ({ page }) => {
-  await navigateWithoutReload(page, "/albums", () => page.getByRole("link", { name: /^Demos/ }).click(), /\/albums\/demos$/);
+  await navigateWithoutReload(page, "/albums", () => page.getByRole("link", { name: /^Don't Look at Me/ }).click(), /\/albums\/dont-look-at-me$/);
   if (features.tour) await navigateWithoutReload(page, "/", () => page.getByRole("link", { name: "All dates" }).click(), /\/tour$/);
   if (features.lyrics) await navigateWithoutReload(page, "/lyrics", () => page.getByRole("link", { name: /Blood Doll/ }).first().click(), /\/lyrics\/blood-doll$/);
 });
