@@ -1,5 +1,5 @@
 ---
-title: "Everybody Likes You"
+title: "Sweet"
 album: dont-look-at-me
 track: 8
 ---
