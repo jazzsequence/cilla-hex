@@ -4,7 +4,7 @@ import { band, features, when } from "./helpers/config";
 
 /** Pages that render in a normal session; /ticket needs query parameters. */
 const pages = [
-  "/", "/albums", "/albums/demos", "/listen", "/bio", "/privacy",
+  "/", "/albums", "/albums/dont-look-at-me", "/listen", "/bio", "/privacy",
   ...when("lyrics", "/lyrics", "/lyrics/blood-doll"),
   ...when("tour", "/tour", "/tickets/sample-city-2027-03-12", "/ticket?show=sample-city-2027-03-12&name=Test&qty=1&order=PRS-TEST01"),
   ...when("press", "/press"),
@@ -64,7 +64,7 @@ test.describe("discovery files", () => {
 
   test("sitemap lists pages, albums and lyrics but not the private ticket page", async ({ request }) => {
     const body = await (await request.get("/sitemap.xml")).text();
-    expect(body).toContain("/albums/demos");
+    expect(body).toContain("/albums/dont-look-at-me");
     if (features.lyrics) expect(body).toContain("/lyrics/blood-doll");
     if (features.pressKit) expect(body).toContain("/press/kit");
     if (features.tour) expect(body).toContain("/tickets/sample-city-2027-03-12");
@@ -113,11 +113,11 @@ test.describe("page metadata", () => {
   }
 
   test("structured data parses and album pages describe their tracks", async ({ page }) => {
-    await page.goto("/albums/demos");
+    await page.goto("/albums/dont-look-at-me");
     const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
     const nodes = blocks.map((b) => JSON.parse(b));
     const album = nodes.find((n) => n["@type"] === "MusicAlbum");
-    expect(album.track).toHaveLength(5);
+    expect(album.track).toHaveLength(17);
     expect(nodes.some((n) => n["@type"] === "BreadcrumbList")).toBe(true);
   });
 });
