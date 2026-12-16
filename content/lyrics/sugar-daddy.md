@@ -1,7 +1,7 @@
 ---
 title: "Sugar Daddy"
-album: demos
-track: 5
+album: dont-look-at-me
+track: 6
 ---
 
 ### Verse 1

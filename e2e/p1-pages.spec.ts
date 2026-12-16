@@ -13,7 +13,7 @@ const PAIRS: [fixture: string, route: string][] = [
   ["home", "/"],
   ["listen", "/listen"],
   ["albums", "/albums"],
-  ["albums-demos", "/albums/demos"],
+  ["albums-dont-look-at-me", "/albums/dont-look-at-me"],
   ...(features.lyrics ? ([["lyrics", "/lyrics"]] as [string, string][]) : []),
   ...(features.press ? ([["press", "/press"]] as [string, string][]) : []),
   ["privacy", "/privacy"],
@@ -69,9 +69,9 @@ test("the test-only route is a 404 for an unknown page", async ({ page }) => {
 });
 
 test("catalog blocks are driven by the catalog, not typed text", async ({ page }) => {
-  await page.goto("/e2e-fixtures/albums-demos");
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Demos");
-  await expect(page.getByRole("listitem").filter({ hasText: "Blood Doll" })).toBeVisible();
+  await page.goto("/e2e-fixtures/albums-dont-look-at-me");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Don't Look at Me");
+  await expect(page.getByRole("listitem").filter({ hasText: "Overdub" })).toBeVisible();
   if (features.lyrics) {
     await page.goto("/e2e-fixtures/lyrics");
     expect(await page.getByRole("link", { name: /Blood Doll/ }).count()).toBeGreaterThan(0);

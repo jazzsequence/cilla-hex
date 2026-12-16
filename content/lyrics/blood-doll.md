@@ -1,7 +1,7 @@
 ---
 title: "Blood Doll"
-album: demos
-track: 2
+album: dont-look-at-me
+track: 5
 ---
 
 ### Verse 1

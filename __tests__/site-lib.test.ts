@@ -25,7 +25,7 @@ describe("lyrics", () => {
 
   it("parses a seeded lyric with its labelled sections", async () => {
     const l = await getLyric("heavy-sleeper");
-    expect(l).toMatchObject({ title: "Heavy Sleeper", album: "demos", track: 4 });
+    expect(l).toMatchObject({ title: "Heavy Sleeper", album: "dont-look-at-me", track: 13 });
     expect(l?.sections.map((x) => x.label)).toEqual(["Verse 1", "Chorus", "Verse 2", "Chorus", "Verse 3", "Bridge", "Final Chorus", "Outro"]);
   });
 
@@ -40,7 +40,7 @@ describe("catalog", () => {
   it("names audio files <NN>-<slug>.m4a", () => {
     const t = { number: 4, slug: "heavy-sleeper", title: "x" };
     expect(audioFile(t)).toBe("04-heavy-sleeper.m4a");
-    expect(audioKey("demos", t)).toBe("demos/04-heavy-sleeper.m4a");
+    expect(audioKey("dont-look-at-me", t)).toBe("dont-look-at-me/04-heavy-sleeper.m4a");
   });
 
   it("has a lyric for every track that claims one", async () => {
@@ -59,10 +59,9 @@ describe("catalog", () => {
     }
   });
 
-  it("has exactly one featured album, and Demos, which is unreleased, has no year", () => {
+  it("has exactly one featured album, and Don't Look at Me carries its 1998 release year", () => {
     expect(albums.filter((a) => a.featured)).toHaveLength(1);
-    expect(albums.find((a) => a.slug === "demos")).toBeDefined();
-    expect(albums.find((a) => a.slug === "demos")?.year).toBeUndefined();
+    expect(albums.find((a) => a.slug === "dont-look-at-me")?.year).toBe(1998);
   });
 });
 

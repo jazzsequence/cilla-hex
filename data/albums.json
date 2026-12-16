@@ -1,36 +1,97 @@
 [
   {
-    "slug": "demos",
-    "title": "Demos",
-    "kind": "Demos",
+    "slug": "dont-look-at-me",
+    "title": "Don't Look at Me",
+    "kind": "LP",
+    "year": 1998,
     "cover": "/images/kitchen.jpg",
-    "blurb": "Five new songs by Cilla Hex, made alone.",
+    "blurb": "Seventeen songs by Cilla Hex, made alone.",
     "featured": true,
     "tracks": [
       {
         "number": 1,
+        "slug": "overdub",
+        "title": "Overdub"
+      },
+      {
+        "number": 2,
+        "slug": "stage-name",
+        "title": "Stage Name"
+      },
+      {
+        "number": 3,
+        "slug": "anybody",
+        "title": "Anybody"
+      },
+      {
+        "number": 4,
         "slug": "hes-my-pusher",
         "title": "He's My Pusher"
       },
       {
-        "number": 2,
+        "number": 5,
         "slug": "blood-doll",
         "title": "Blood Doll"
       },
       {
-        "number": 3,
+        "number": 6,
+        "slug": "sugar-daddy",
+        "title": "Sugar Daddy"
+      },
+      {
+        "number": 7,
+        "slug": "the-assistant",
+        "title": "The Assistant"
+      },
+      {
+        "number": 8,
         "slug": "everybody-likes-you",
         "title": "Everybody Likes You"
       },
       {
-        "number": 4,
+        "number": 9,
+        "slug": "nowhere",
+        "title": "Nowhere"
+      },
+      {
+        "number": 10,
+        "slug": "the-other-window",
+        "title": "The Other Window"
+      },
+      {
+        "number": 11,
+        "slug": "honeymoon",
+        "title": "Honeymoon"
+      },
+      {
+        "number": 12,
+        "slug": "green",
+        "title": "Green"
+      },
+      {
+        "number": 13,
         "slug": "heavy-sleeper",
         "title": "Heavy Sleeper"
       },
       {
-        "number": 5,
-        "slug": "sugar-daddy",
-        "title": "Sugar Daddy"
+        "number": 14,
+        "slug": "the-swimmer",
+        "title": "The Swimmer"
+      },
+      {
+        "number": 15,
+        "slug": "make-you-up",
+        "title": "Make You Up"
+      },
+      {
+        "number": 16,
+        "slug": "passport",
+        "title": "Passport"
+      },
+      {
+        "number": 17,
+        "slug": "pilot-light",
+        "title": "Pilot Light"
       }
     ]
   }

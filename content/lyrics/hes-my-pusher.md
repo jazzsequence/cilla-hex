@@ -1,7 +1,7 @@
 ---
 title: "He's My Pusher"
-album: demos
-track: 1
+album: dont-look-at-me
+track: 4
 ---
 
 ### Verse 1
