@@ -1,7 +1,7 @@
 ---
 title: "Everybody Likes You"
-album: demos
-track: 3
+album: dont-look-at-me
+track: 8
 ---
 
 ### Verse 1
