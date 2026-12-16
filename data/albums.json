@@ -1,5 +1,76 @@
 [
   {
+    "slug": "dont-look-at-me",
+    "title": "Don't Look at Me",
+    "kind": "LP",
+    "year": 1998,
+    "cover": "/images/kitchen.jpg",
+    "blurb": "Seventeen songs by Cilla Hex, made alone.",
+    "featured": false,
+    "tracks": [
+      {
+        "number": 1,
+        "slug": "overdub",
+        "title": "Overdub"
+      },
+      {
+        "number": 2,
+        "slug": "stage-name",
+        "title": "Stage Name"
+      },
+      {
+        "number": 3,
+        "slug": "anybody",
+        "title": "Anybody"
+      },
+      {
+        "number": 7,
+        "slug": "the-assistant",
+        "title": "The Assistant"
+      },
+      {
+        "number": 9,
+        "slug": "nowhere",
+        "title": "Nowhere"
+      },
+      {
+        "number": 10,
+        "slug": "the-other-window",
+        "title": "The Other Window"
+      },
+      {
+        "number": 11,
+        "slug": "honeymoon",
+        "title": "Honeymoon"
+      },
+      {
+        "number": 12,
+        "slug": "green",
+        "title": "Green"
+      },
+      {
+        "number": 14,
+        "slug": "the-swimmer",
+        "title": "The Swimmer"
+      },
+      {
+        "number": 15,
+        "slug": "make-you-up",
+        "title": "Make You Up"
+      },
+      {
+        "number": 16,
+        "slug": "passport",
+        "title": "Passport"
+      },
+      {
+        "number": 17,
+        "slug": "pilot-light",
+        "title": "Pilot Light"
+      }
+    ]
+  },
+  {
     "slug": "demos",
     "title": "Demos",
     "kind": "Demos",
