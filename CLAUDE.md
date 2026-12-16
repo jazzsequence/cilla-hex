@@ -12,7 +12,7 @@ because the list itself would give the topics away. It has 4 entries. The review
 
 Recorded by `/init-band` on 2026-11-19. Change them in `band.config.json` (then `pnpm theme` if the palette or type changed), not here; this list is the why.
 
-- **Band:** Cilla Hex, a fictional act (pages never present it as real). Demos made alone while the band is on pause.
+- **Band:** Cilla Hex, a fictional act (pages never present it as real). Its one album so far is Don't Look at Me, seventeen songs made alone.
 - **Sections on:** Lyrics, Press kit. **Off:** Tour and tickets, Merch, Tour map, Press; their routes return 404 and they drop out of the nav, sitemap and `llms.txt`. There is no `/press` page (no press yet); the press kit is its own switch, `features.pressKit`, and a P1-only page.
 - **Type:** headings and the wordmark in Abril Fatface (single weight, used as designed), body in Courier Prime, kickers in Bodoni Moda (variable). This is the trial's "Pageant sash: Abril Fatface", picked 2026-11-19. The trial showed the kicker in italic; that was trial-only CSS (`.font-kicker` has no italic and the config names only a face), so the site's kickers are upright until a design PR adds it.
 - **Palette:** "Foggy Peninsula" (slate-blue surfaces, fog-grey text, stucco-pink accent), picked 2026-11-19 from the trial; see `band.config.json`; the gate needed no adjustments.

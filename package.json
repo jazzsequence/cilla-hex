@@ -1,7 +1,7 @@
 {
   "name": "cilla-hex",
   "version": "0.1.0",
-  "description": "Demos made alone while the band is on pause.",
+  "description": "Seventeen songs by Cilla Hex, made alone.",
   "private": true,
   "type": "module",
   "scripts": {
