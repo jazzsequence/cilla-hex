@@ -25,7 +25,7 @@ describe("lyrics", () => {
 
   it("parses a seeded lyric with its labelled sections", async () => {
     const l = await getLyric("heavy-sleeper");
-    expect(l).toMatchObject({ title: "Heavy Sleeper", album: "demos", track: 4 });
+    expect(l).toMatchObject({ title: "Heavy Sleeper", album: "dont-look-at-me", track: 13 });
     expect(l?.sections.map((x) => x.label)).toEqual(["Verse 1", "Chorus", "Verse 2", "Chorus", "Verse 3", "Bridge", "Final Chorus", "Outro"]);
   });
 
