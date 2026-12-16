@@ -1,6 +1,6 @@
 # Cilla Hex
 
-Demos made alone while the band is on pause.
+Seventeen songs by Cilla Hex, made alone.
 
 Cilla Hex, singer of Dead Prom Queens, steps out on her own.
 
