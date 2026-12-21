@@ -87,8 +87,8 @@ importers:
         version: 4.3.5
     devDependencies:
       '@atproto/api':
-        specifier: ^0.32.11
-        version: 0.32.11
+        specifier: ^0.33.2
+        version: 0.33.2
       '@axe-core/playwright':
         specifier: ^4.14.1
         version: 4.14.1(playwright-core@1.65.2)
@@ -96,14 +96,14 @@ importers:
         specifier: ^9.27.0
         version: 9.39.5
       '@fontsource/anton':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource/bebas-neue':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@fontsource/cutive-mono':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -216,24 +216,24 @@ packages:
   '@asamuzakjp/nwsapi@2.3.9':
     resolution: {integrity: sha512-n8GuYSrI9bF7FFZ/SjhwevlHc8xaVlb/7HmHelnc/PZXBD2ZR49NnN9sMMuDdEGPeeRQ5d0hqlSlEpgCX3Wl0Q==}
 
-  '@atproto/api@0.32.11':
-    resolution: {integrity: sha512-6WzZiVmq3VwJMWdZ5gcuWAv6JBUXSDezcyIquF0Dlw2C4JKplh8Uf5swjclP0T3ohWkC44uKviSwEv4U7K05nQ==}
+  '@atproto/api@0.33.2':
+    resolution: {integrity: sha512-h/qerXHutEih8FtjmzZt0WFzLbFYOu2NNWVwoPezHVTye0A2lLp2Gd655avPwdSsjtV/0d4l/hTAlVz8F79U4w==}
     engines: {node: '>=22'}
 
-  '@atproto/common-web@0.5.22':
-    resolution: {integrity: sha512-2LRiXX6NNamK4CJY5AUabO5jp5V1Azs2ICoiQF7lzHv5ZidSiL0bypxpQlWyQ584xTJF0358RrFNCH35Mdfxfg==}
+  '@atproto/common-web@0.5.23':
+    resolution: {integrity: sha512-fp4pvdIpxwxe0f2Hyl+Mh3U6A20lDA0jTmkn2e+3KplwA6V0mbYL3bBLhQjyudKDnV24v3uAcZh1rYwof7jeug==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-data@0.1.12':
-    resolution: {integrity: sha512-6YZEBboH173tn2drWhiTMe1q5bCrkEJXwFOOLWQW0+7RqRn3qdMlo3YzorLE2rBNSkcezXNKGqCaBq+xn5Ylsg==}
+  '@atproto/lex-data@0.1.13':
+    resolution: {integrity: sha512-UBcGlNgrAJZ+5QCD5VqwMZAI39ApBuLCtCb2pdWpbHeu3saOuN07xLgRNAeG0I+N0E4mG5gOc7Wb017iUp2bcQ==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-json@0.2.0':
-    resolution: {integrity: sha512-Qel0Q7/Ujy8FogJz6uKpGGL6tX7X/4rfjdlUTEQEr3t8qrQqi9PhZh3DBkKwltjE6rzXbqBUD0sROjBgc3TqVQ==}
+  '@atproto/lex-json@0.2.1':
+    resolution: {integrity: sha512-6xM2Acdh0jzTwf/dd9dL1wDxd1lbkO62Kxl578nOgEzrku3G/6+QKV+gN6mkCYearvEDZbibVVcDnHIsCMBN8Q==}
     engines: {node: '>=22'}
 
-  '@atproto/lexicon@0.7.24':
-    resolution: {integrity: sha512-Rbyaj3MHsMNOGdnOXapQT1rMYcRfIBv7d05WU+AMnwN9MTZCez3rCD0ZdLJsqkK5qEeKqWZmt1DBn1EGkoLbFA==}
+  '@atproto/lexicon@0.7.25':
+    resolution: {integrity: sha512-4pj6sAnpQNWWXQske/4GNRSj3NOfnoDSZ7LtbrM/K1Hv023QqpBP8z3J3PraMJnITj8lCQpBlSMDHIfK6WntHA==}
     engines: {node: '>=22'}
 
   '@atproto/syntax@0.8.0':
@@ -334,8 +334,8 @@ packages:
     resolution: {integrity: sha512-6E3Mi1r0B0umq6vmZa4/78q+64fqO2YY0THUdjDPKUCKhNb0yQy5NQIaPHCSD3ryTgiTss//P4JsWS80AsZ6LQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/parser@7.29.20':
-    resolution: {integrity: sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==}
+  '@babel/parser@7.29.21':
+    resolution: {integrity: sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -717,17 +717,17 @@ packages:
   '@fontsource/abril-fatface@5.3.0':
     resolution: {integrity: sha512-voKCJEhGGZNdlk+OS3uFRSDV/HWbs6TAy7qKe9wXq96Uzwadfksyk5eyXLa1T5FkEazBgpHRMRSFBKfA3rbKbg==}
 
-  '@fontsource/anton@5.3.0':
-    resolution: {integrity: sha512-OR1D5n124n2XRs66SbX7IjcOSptljEJE8FcDNnlni2y1/M6KpTx7cU2PIWzTSsBj4WFkHPw24On8qw3qkQZuTw==}
+  '@fontsource/anton@5.3.1':
+    resolution: {integrity: sha512-pwBxmiujC534yqy9tn2AXtBTavn9tXFADurVOSJmcu6W3QFTNr4A9r+u/BP50dJBDljkByH+neXr7ISteKt0Fg==}
 
-  '@fontsource/bebas-neue@5.3.0':
-    resolution: {integrity: sha512-nCxMEb9Bg9sjNWm9TIOsvHKDMLRUfEZPWpLgYu6m9KavZZVSA/WoHzI5wROwqA+eNwEi/PNBAcB5Co7HA3S0Cw==}
+  '@fontsource/bebas-neue@5.3.1':
+    resolution: {integrity: sha512-HGNIidfZwrosUnhuajVMR76AsXsvCXqIAs4/dHcNri/kWXmKBKu08304SgqAIx3FVhLAimwpioSsBgNQGEFC8w==}
 
   '@fontsource/courier-prime@5.3.0':
     resolution: {integrity: sha512-KIi1k4VG1Wv+/CGpb1AUpLkUuOAQA6zmvthqxOZGN0AV8BEgQgbK7qAtquv14zsBJAY1bb5BHIEbWVFLgENh0w==}
 
-  '@fontsource/cutive-mono@5.3.0':
-    resolution: {integrity: sha512-2E3zbb6eLvsw9cqeXNeoxWPMD0Dqs3z0DlgeUuB6NSjwkOVLFVp6T0DG36OERKfC4Nb+6QhU1kEOIctZbq49hg==}
+  '@fontsource/cutive-mono@5.3.1':
+    resolution: {integrity: sha512-VasEAblpdzG9HgPwzZ4P/ZtUAmD7WaSRrfVBRaB0kdf2WFG88BKr7QXfmP6+zCbys6d4HyBEIeGlqFWyRN4sPg==}
 
   '@google-cloud/paginator@7.3.0':
     resolution: {integrity: sha512-S4b7aboiB8lVZezHQp/ub32A3vzJo6h4TzR0pjliMM/qYHMqzAoZtlS8q5nrJ0R6b9kXvlf4TjQXM7O+HY4IkA==}
@@ -5205,8 +5205,8 @@ packages:
     resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
     engines: {node: '>=20.18.1'}
 
-  unicode-segmenter@0.14.5:
-    resolution: {integrity: sha512-jHGmj2LUuqDcX3hqY12Ql+uhUTn8huuxNZGq7GvtF6bSybzH3aFgedYu/KTzQStEgt1Ra2F3HxadNXsNjb3m3g==}
+  unicode-segmenter@0.17.3:
+    resolution: {integrity: sha512-hKZwqBjJDmqNrq1+LjDxck1qLzJFcLLJM2Xq92ORRHOuau6GSHeELmn+uyk6zNH1CK9mogrUJGP9WJCJUQXMAw==}
 
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
@@ -5627,10 +5627,10 @@ snapshots:
 
   '@asamuzakjp/nwsapi@2.3.9': {}
 
-  '@atproto/api@0.32.11':
+  '@atproto/api@0.33.2':
     dependencies:
-      '@atproto/common-web': 0.5.22
-      '@atproto/lexicon': 0.7.24
+      '@atproto/common-web': 0.5.23
+      '@atproto/lexicon': 0.7.25
       '@atproto/syntax': 0.8.0
       '@atproto/xrpc': 0.8.23
       await-lock: 3.0.0
@@ -5638,29 +5638,29 @@ snapshots:
       tlds: 1.261.0
       zod: 3.25.76
 
-  '@atproto/common-web@0.5.22':
+  '@atproto/common-web@0.5.23':
     dependencies:
-      '@atproto/lex-data': 0.1.12
-      '@atproto/lex-json': 0.2.0
+      '@atproto/lex-data': 0.1.13
+      '@atproto/lex-json': 0.2.1
       '@atproto/syntax': 0.8.0
       zod: 3.25.76
 
-  '@atproto/lex-data@0.1.12':
+  '@atproto/lex-data@0.1.13':
     dependencies:
       multiformats: 13.4.2
       tslib: 2.9.1
-      unicode-segmenter: 0.14.5
+      unicode-segmenter: 0.17.3
 
-  '@atproto/lex-json@0.2.0':
+  '@atproto/lex-json@0.2.1':
     dependencies:
-      '@atproto/lex-data': 0.1.12
+      '@atproto/lex-data': 0.1.13
       tslib: 2.9.1
 
-  '@atproto/lexicon@0.7.24':
+  '@atproto/lexicon@0.7.25':
     dependencies:
-      '@atproto/common-web': 0.5.22
-      '@atproto/lex-data': 0.1.12
-      '@atproto/lex-json': 0.2.0
+      '@atproto/common-web': 0.5.23
+      '@atproto/lex-data': 0.1.13
+      '@atproto/lex-json': 0.2.1
       '@atproto/syntax': 0.8.0
       multiformats: 13.4.2
       zod: 3.25.76
@@ -5672,7 +5672,7 @@ snapshots:
 
   '@atproto/xrpc@0.8.23':
     dependencies:
-      '@atproto/lexicon': 0.7.24
+      '@atproto/lexicon': 0.7.25
       zod: 3.25.76
 
   '@axe-core/playwright@4.14.1(playwright-core@1.65.2)':
@@ -5695,7 +5695,7 @@ snapshots:
       '@babel/helper-compilation-targets': 7.29.13
       '@babel/helper-module-transforms': 7.29.14(@babel/core@7.29.13)
       '@babel/helpers': 7.29.14
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/template': 7.29.7
       '@babel/traverse': 7.29.14
       '@babel/types': 7.29.14
@@ -5730,7 +5730,7 @@ snapshots:
 
   '@babel/generator@7.29.14':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
@@ -5809,7 +5809,7 @@ snapshots:
       '@babel/template': 7.29.7
       '@babel/types': 7.29.20
 
-  '@babel/parser@7.29.20':
+  '@babel/parser@7.29.21':
     dependencies:
       '@babel/types': 7.29.20
 
@@ -5844,7 +5844,7 @@ snapshots:
       '@babel/code-frame': 7.29.7
       '@babel/generator': 7.29.14
       '@babel/helper-globals': 7.29.7
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/template': 7.29.7
       '@babel/types': 7.29.14
       debug: 4.4.3
@@ -6157,13 +6157,13 @@ snapshots:
 
   '@fontsource/abril-fatface@5.3.0': {}
 
-  '@fontsource/anton@5.3.0': {}
+  '@fontsource/anton@5.3.1': {}
 
-  '@fontsource/bebas-neue@5.3.0': {}
+  '@fontsource/bebas-neue@5.3.1': {}
 
   '@fontsource/courier-prime@5.3.0': {}
 
-  '@fontsource/cutive-mono@5.3.0': {}
+  '@fontsource/cutive-mono@5.3.1': {}
 
   '@google-cloud/paginator@7.3.0':
     dependencies:
@@ -6801,7 +6801,7 @@ snapshots:
 
   '@puckeditor/cli@0.25.0-canary.8b6e0f33(@types/node@26.6.11)':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@inquirer/checkbox': 4.3.2(@types/node@26.6.11)
       '@inquirer/confirm': 5.1.21(@types/node@26.6.11)
       '@inquirer/input': 4.3.1(@types/node@26.6.11)
@@ -7498,7 +7498,7 @@ snapshots:
 
   '@types/babel__core@7.20.5':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.14
       '@types/babel__generator': 7.27.0
       '@types/babel__template': 7.4.4
@@ -7510,7 +7510,7 @@ snapshots:
 
   '@types/babel__template@7.4.4':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
 
   '@types/babel__traverse@7.28.0':
@@ -11243,7 +11243,7 @@ snapshots:
 
   undici@7.30.2: {}
 
-  unicode-segmenter@0.14.5: {}
+  unicode-segmenter@0.17.3: {}
 
   unified@11.0.5:
     dependencies:
